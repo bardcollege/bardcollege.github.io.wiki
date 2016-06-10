@@ -1,5 +1,3 @@
-## Quotes 
-
 "You think you know when you learn, are more sure when you can write,
 even more when you can teach, but certain when you can program." 
 [Alan Perlis](https://en.wikipedia.org/wiki/Alan_Perlis).
