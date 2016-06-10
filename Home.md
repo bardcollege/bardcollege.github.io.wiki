@@ -1,4 +1,5 @@
-## [Linking](http://bard.jsbin.com/) Language and Thinking with Code (2016 Edition)
+## [Linking](http://bard.jsbin.com/) Language and Thinking with Code 
+(2016 Edition)
 ###Code as Language
 
 *DECODING CODE: What do we mean by code?*
