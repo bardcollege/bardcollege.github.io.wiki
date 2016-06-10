@@ -1,5 +1,3 @@
-## Resources & References
-
 **Software Studies: A Lexicon**. Edited by Fuller. MIT Press. 2008. <http://dm.ncl.ac.uk/courseblog/files/2010/02/softwarestudies.pdf>
  - "Code (or, How You Can Write Something Differently)". Friedrich Kittler. Pg. 40--47
  - "Language". Cramer. Pg. 168--173
