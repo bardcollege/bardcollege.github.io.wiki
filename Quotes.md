@@ -1,12 +1,13 @@
 ## Quotes 
 
 "You think you know when you learn, are more sure when you can write,
-even more when you can teach, but certain when you can program." Alan
-Perlis.
+even more when you can teach, but certain when you can program." 
+[Alan Perlis](https://en.wikipedia.org/wiki/Alan_Perlis).
 
 "Science is knowledge which we understand so well that we can teach it
 to a computer; and if we don't fully understand something, it is an art
-to deal with it." Donald Knuth. *Computer Programming as an Art*.
+to deal with it." 
+[Donald Knuth](https://en.wikipedia.org/wiki/Donald_Knuth). *Computer Programming as an Art*.
 
 "The programmer, like the poet, works only slightly removed from pure
 thought-stuff. He builds his castles in the air, from air, creating by
@@ -18,8 +19,8 @@ outputs separate from the construct itself. It prints results, draws
 pictures, produces sounds, moves arms. The magic of myth and legend has
 come true in our time. One types the correct incantation on a keyboard,
 and a display screen comes to life, showing things that never were nor
-could be." [Fred
-Brooks](https://en.wikipedia.org/wiki/Fred_Brooks). 
+could be." 
+[Fred Brooks](https://en.wikipedia.org/wiki/Fred_Brooks). 
 [*The Mythical Man Month*](https://archive.org/stream/mythicalmanmonth00fred/mythicalmanmonth00fred_djvu.txt%2520https://cs.calvin.edu/courses/cs/108/snelesen/references/brooks.html).
 [The Joys and Woes of the Craft.](https://cs.calvin.edu/courses/cs/262/kvlinden/references/brooksJoysAndWoes.html)
 
@@ -35,7 +36,8 @@ child programs the computer and in doing so, both acquires a sense of
 mastery over a piece of the most modern and powerful technology and
 establishes an intimate contact with some of the deepest ideas from
 science, from mathematics, and from the art of intellectual model
-building". Papert. **Mindstorms**.
+building". 
+[Seymour Papert](https://en.wikipedia.org/wiki/Seymour_Papert). **Mindstorms**.
 
 "For one thing, the entry cost will be very low, in the same sense that
 the entry cost for writing is low today. As a result, millions of people
@@ -48,6 +50,6 @@ serious programming, almost everyone will be a potential customer for
 serious programs of some kind Furthermore, such a mass market will
 require mass distribution. Analogues of bookstores, newsstands and
 magazine subscriptions seem plausible, as well as the kind of mail-order
-and home improvement marketing patterns we have now. Butler Lampson
-(1972). [Programmers as
-Authors](http://research.microsoft.com/en-us/um/people/blampson/10-SPEGuestEditorial/WebPage.html).
+and home improvement marketing patterns we have now. 
+[Butler Lampson](https://en.wikipedia.org/wiki/Butler_Lampson). 
+[Programmers as Authors](http://research.microsoft.com/en-us/um/people/blampson/10-SPEGuestEditorial/WebPage.html).
