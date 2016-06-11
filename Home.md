@@ -28,9 +28,9 @@
 
 *HOW is code language (or not)?*
  - Structure/Grammar: Chomsky [hierarchy](https://www.cs.wmich.edu/~bhardin/cs4850/ChomskyPresentation.pdf);
-    [Universality](https://en.wikipedia.org/wiki/Church%25E2%2580%2593Turing_thesis)
+    [Universality](https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis)
  - Semantics: symbol types, predicate logic, representations
-     - Self-reference ([Barber](https://en.wikipedia.org/wiki/Barber_paradox) & [Grelling-Nelson](https://en.wikipedia.org/wiki/Grelling%25E2%2580%2593Nelson_paradox) Paradoxes; [Quines](https://en.wikipedia.org/wiki/Quine_(computing)))
+     - Self-reference ([Barber](https://en.wikipedia.org/wiki/Barber_paradox) & [Grelling-Nelson](https://en.wikipedia.org/wiki/Grelling%E2%80%93Nelson_paradox) Paradoxes; [Quines](https://en.wikipedia.org/wiki/Quine_(computing)))
  - [Literacy](http://www.digitalliteracy.gov/): Reading & Writing (close-reading code: view-source)
  -  Diversity of coding languages ([Hello World](https://en.wikibooks.org/wiki/Computer_Programming/Hello_world) in many languages including the [esoteric](https://en.wikipedia.org/wiki/Esoteric_programming_language))
  - Evolution of Language & Language Evolution
