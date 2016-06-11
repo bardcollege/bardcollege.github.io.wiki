@@ -17,3 +17,5 @@
 Ben Shneiderman. IEEE Computer. 1983.
 
 ["Computer Programming as an Art"](http://delivery.acm.org/10.1145/1290000/1283929/a1974-knuth.pdf?ip%3D68.194.168.151%26id%3D1283929%26acc%3DOPEN%26key%3D4D4702B0C3E38B35%252E4D4702B0C3E38B35%252E4D4702B0C3E38B35%252E6D218144511F3437%26CFID%3D624262837%26CFTOKEN%3D75782568%26__acm__%3D1464884978_0aa6012d63415f29146c9e75c52d09a6). Donald Knuth. ACM Turing Award Lecture. 1974.
+
+["Reflections on Trusting Trust"](https://www.ece.cmu.edu/~ganger/712.fall02/papers/p761-thompson.pdf). Ken Thompson. ACM Turing Award Lecture. 1984.
