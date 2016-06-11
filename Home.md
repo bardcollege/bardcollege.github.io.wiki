@@ -53,8 +53,7 @@
 
 *TOOLS: Code & Language*
 
- - [Mozilla's Learning Web Development](https://developer.mozilla.org/en-US/Learn)
+ - [Mozilla's Learning Web Development](https://developer.mozilla.org/en-US/Learn); [RiTA](http://rednoise.org/rita/)
  - Github Pages: [http://jmcglone.com/guides/github-pages/](http://jmcglone.com/guides/github-pages/) & [github gists](https://gist.github.com/)
  - [jsbin](https://jsbin.com/help/getting-started); [jsbin+gists](https://jsbin.com/help/import-gists)
  - [Hypothes.is](http://kris.shaffermusic.com/2016/04/hypothesis-public-research-notebook/); [https://hypothes.is/quick-start-guide/](https://hypothes.is/quick-start-guide/)
- - [RiTA](http://rednoise.org/rita/); [TextBlob](http://textblob.readthedocs.io/en/dev/)
