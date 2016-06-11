@@ -48,6 +48,6 @@ serious programming, almost everyone will be a potential customer for
 serious programs of some kind Furthermore, such a mass market will
 require mass distribution. Analogues of bookstores, newsstands and
 magazine subscriptions seem plausible, as well as the kind of mail-order
-and home improvement marketing patterns we have now. 
+and home improvement marketing patterns we have now."
 [Butler Lampson](https://en.wikipedia.org/wiki/Butler_Lampson). 
 [Programmers as Authors](http://research.microsoft.com/en-us/um/people/blampson/10-SPEGuestEditorial/WebPage.html).
