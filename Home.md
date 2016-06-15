@@ -55,7 +55,8 @@
 
  - [Mozilla's Learning Web Development](https://developer.mozilla.org/en-US/Learn); [RiTA](http://rednoise.org/rita/); [p5.js](http://p5js.org/)
  - Github Pages: [http://jmcglone.com/guides/github-pages/](http://jmcglone.com/guides/github-pages/) & [github gists](https://gist.github.com/)
- - What editor??? Sublime, Brackets, Atom with [git](http://stackoverflow.com/questions/33325204/how-can-i-run-git-commit-and-git-push-in-atom) *the state of editor and git support is worrisome*
+ - What editor??? Sublime, Brackets, Atom with [git](http://stackoverflow.com/questions/33325204/how-can-i-run-git-commit-and-git-push-in-atom) 
+    - [brackets](http://brackets.io/) has decent git support and live preview; probably best bet
  - [jsbin](https://jsbin.com/help/getting-started); [jsbin+gists](https://jsbin.com/help/import-gists)
  - [codepen](http://codepen.io); exports to [gists](https://gist.github.com/keithohara/39f3598da97d4cff7868d2bcf1412f9b) with versioning
  - [Hypothes.is](http://kris.shaffermusic.com/2016/04/hypothesis-public-research-notebook/); [https://hypothes.is/quick-start-guide/](https://hypothes.is/quick-start-guide/)
