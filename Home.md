@@ -33,7 +33,6 @@
  - Semantics: symbol types, predicate logic, representations
      - Self-reference ([Barber](https://en.wikipedia.org/wiki/Barber_paradox) & [Grelling-Nelson](https://en.wikipedia.org/wiki/Grelling%E2%80%93Nelson_paradox) Paradoxes; [Quines](https://en.wikipedia.org/wiki/Quine_(computing)))
      - Is there a readable/interesting overview of what it takes to make a programming language?  If so, contrasting what is learned about code with what is known about language.
-     - Eric Zimmerman offers a language game in Switching Codes that highlights the role of syntax and semantics in human language.
  - [Literacy](http://www.digitalliteracy.gov/): Reading & Writing (close-reading code: view-source)
  -  Diversity of coding languages ([Hello World](https://en.wikibooks.org/wiki/Computer_Programming/Hello_world) in many languages including the [esoteric](https://en.wikipedia.org/wiki/Esoteric_programming_language))
  - Evolution of Language & Language Evolution
