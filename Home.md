@@ -28,7 +28,7 @@
 - What does it mean [for software to be free](http://www.gnu.org/philosophy/free-sw.en.html)?
 
 *HOW is code language (or not)?*
- - Structure/Grammar: Chomsky [hierarchy](https://www.cs.wmich.edu/~bhardin/cs4850/ChomskyPresentation.pdf);
+ - Form/Structure/Grammar; Chomsky [hierarchy](https://www.cs.wmich.edu/~bhardin/cs4850/ChomskyPresentation.pdf);
     [Universality](https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis)
  - Semantics: symbol types, predicate logic, representations
      - Self-reference ([Barber](https://en.wikipedia.org/wiki/Barber_paradox) & [Grelling-Nelson](https://en.wikipedia.org/wiki/Grelling%E2%80%93Nelson_paradox) Paradoxes; [Quines](https://en.wikipedia.org/wiki/Quine_(computing)))
