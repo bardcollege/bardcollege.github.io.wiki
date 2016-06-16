@@ -28,8 +28,7 @@
 - What does it mean [for software to be free](http://www.gnu.org/philosophy/free-sw.en.html)?
 
 *HOW is code language (or not)?*
- - Form/Genre/[Structure](http://www.oxfordreference.com/page/structure_of_book/the-structure-of-a-book)/Grammar; Chomsky [hierarchy](https://www.cs.wmich.edu/~bhardin/cs4850/ChomskyPresentation.pdf);
-    [Universality](https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis)
+ - Form/Genre/[Structure](http://www.oxfordreference.com/page/structure_of_book/the-structure-of-a-book)/[Grammar](https://www.cs.wmich.edu/~bhardin/cs4850/ChomskyPresentation.pdf)
  - Semantics: symbol types, predicate logic, representations
      - Self-reference ([Barber](https://en.wikipedia.org/wiki/Barber_paradox) & [Grelling-Nelson](https://en.wikipedia.org/wiki/Grelling%E2%80%93Nelson_paradox) Paradoxes; [Quines](https://en.wikipedia.org/wiki/Quine_(computing)))
  - [Literacy](http://www.digitalliteracy.gov/): Reading & Writing (close-reading code: view-source)
@@ -39,7 +38,7 @@
      - Ancestry of [coding languages](https://ccrma.stanford.edu/courses/250a-fall-2005/docs/ComputerLanguagesChart.png);
     [natural languages](http://ed.ted.com/lessons/how-languages-evolve-alex-gendler); [engineered languages](https://en.wikipedia.org/wiki/Esperanto_Wikipedia)
  - Communities around coding languages (e.g., [github](https://github.com/) & [ruby controversy](https://bugs.ruby-lang.org/issues/12004))
- - [Translation: Compilers and Interpreters](https://en.wikipedia.org/wiki/Translator_(computing))
+ - [Translation: Compilers and Interpreters](https://en.wikipedia.org/wiki/Translator_(computing)); [Universality](https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis)
  - [Internationalization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
  - [Diffs](http://catb.org/jargon/html/D/diff.html); [Patches](https://linuxacademy.com/blog/linux/introduction-using-diff-and-patch/) and [versions](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
 
