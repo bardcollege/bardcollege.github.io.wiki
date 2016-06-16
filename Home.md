@@ -24,7 +24,7 @@
       [Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds);
       [Carmack](https://twitter.com/ID_AA_Carmack)
 - The [User](http://www.quotes.net/quote/18165)
-- Historians?
+- [Historians](http://www.archives.gov/preservation/professionals/archivist-code.html)
 - What does it mean [for software to be free](http://www.gnu.org/philosophy/free-sw.en.html)?
 
 *HOW is code language (or not)?*
