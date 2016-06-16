@@ -41,6 +41,7 @@
  - Communities around coding languages (e.g., [github](https://github.com/) & [ruby controversy](https://bugs.ruby-lang.org/issues/12004))
  - [Translation: Compilers and Interpreters](https://en.wikipedia.org/wiki/Translator_(computing))
  - [Internationalization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
+ - [Diffs](http://catb.org/jargon/html/D/diff.html) and [Patches(https://linuxacademy.com/blog/linux/introduction-using-diff-and-patch/)
 
 *WHY: What is the purpose of code?*
 
