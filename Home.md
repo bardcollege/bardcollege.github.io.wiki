@@ -38,9 +38,9 @@
      - Oral → Written → Code?
      - Ancestry of [coding languages](https://ccrma.stanford.edu/courses/250a-fall-2005/docs/ComputerLanguagesChart.png);
     [natural languages](http://ed.ted.com/lessons/how-languages-evolve-alex-gendler); [engineered languages](https://en.wikipedia.org/wiki/Esperanto_Wikipedia)
- - [Internationalization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
  - Communities around coding languages (e.g., [github](https://github.com/) & [ruby controversy](https://bugs.ruby-lang.org/issues/12004))
  - [Translation: Compilers and Interpreters](https://en.wikipedia.org/wiki/Translator_(computing))
+ - [Internationalization](https://en.wikipedia.org/wiki/Internationalization_and_localization)
 
 *WHY: What is the purpose of code?*
 
