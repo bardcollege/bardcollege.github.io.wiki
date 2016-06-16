@@ -13,7 +13,7 @@
 - The Machines (e.g. [Intel x86 machines](https://en.wikipedia.org/wiki/X86_assembly_language);
     [player pianos](https://www.youtube.com/watch?v%3DaseMAEctM1s);
     [Jacquard looms](https://www.youtube.com/watch?v%3DlwozgRPLVC8))
-- The Original Programmer(s), Other Programmers
+- The Programmers (Original Creators, Maintainers, Extenders)
     - [Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace);
       [Turing](https://en.wikipedia.org/wiki/Alan_turing);
       [Shannon](https://en.wikipedia.org/wiki/Claude_Shannon);
