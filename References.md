@@ -5,7 +5,7 @@
 
 **CODE: The Hidden Language of Computer Hardware and Software**. Petzold. Microsoft Press. 2000. (Book is beyond the scope, but [the interview with author](http://www.amazon.com/exec/obidos/tg/feature/-/13004/102-1065488-6486457) is worthwhile)
 
-[Figment: The Switching Codes Game](http://press.uchicago.edu/books/switchingcodes/index.html). Eric Zimmerman: offers a language game in Switching Codes that highlights the role of syntax and semantics in human language.
+[Figment: The Switching Codes Game](http://press.uchicago.edu/books/switchingcodes/index.html). Eric Zimmerman: offers a language game that highlights the role of syntax and semantics in human language.
 
 ["Machine Bias: There’s software used across the country to predict future criminals. And it’s biased against blacks."](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing) Julia Angwin, Jeff Larson, Surya Mattu and Lauren Kirchner.  ProPublica. May 23, 2016.
 
