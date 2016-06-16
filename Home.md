@@ -13,7 +13,7 @@
 - The Machines (e.g. [Intel x86 machines](https://en.wikipedia.org/wiki/X86_assembly_language);
     [player pianos](https://www.youtube.com/watch?v%3DaseMAEctM1s);
     [Jacquard looms](https://www.youtube.com/watch?v%3DlwozgRPLVC8))
-- The Programmer(s)
+- The Original Programmer(s), Other Programmers
     - [Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace);
       [Turing](https://en.wikipedia.org/wiki/Alan_turing);
       [Shannon](https://en.wikipedia.org/wiki/Claude_Shannon);
@@ -24,6 +24,7 @@
       [Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds);
       [Carmack](https://twitter.com/ID_AA_Carmack)
 - The [User](http://www.quotes.net/quote/18165)
+- Historians?
 - What does it mean [for software to be free](http://www.gnu.org/philosophy/free-sw.en.html)?
 
 *HOW is code language (or not)?*
@@ -31,6 +32,8 @@
     [Universality](https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis)
  - Semantics: symbol types, predicate logic, representations
      - Self-reference ([Barber](https://en.wikipedia.org/wiki/Barber_paradox) & [Grelling-Nelson](https://en.wikipedia.org/wiki/Grelling%E2%80%93Nelson_paradox) Paradoxes; [Quines](https://en.wikipedia.org/wiki/Quine_(computing)))
+     - Is there a readable/interesting overview of what it takes to make a programming language?  If so, contrasting what is learned about code with what is known about language.
+     - Eric Zimmerman offers a language game in Switching Codes that highlights the role of syntax and semantics in human language.
  - [Literacy](http://www.digitalliteracy.gov/): Reading & Writing (close-reading code: view-source)
  -  Diversity of coding languages ([Hello World](https://en.wikibooks.org/wiki/Computer_Programming/Hello_world) in many languages including the [esoteric](https://en.wikipedia.org/wiki/Esoteric_programming_language))
  - Evolution of Language & Language Evolution
