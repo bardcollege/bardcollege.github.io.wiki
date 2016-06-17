@@ -14,6 +14,7 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
 ## How to do things with words
 * pragmatics
 * algorithms
+* Austin's (*How to do things with words*)(http://www.ling.upenn.edu/~rnoyer/courses/103/Austin.pdf)
 
 ## Syntax and semantics (& pragmatics)
 * can computation help us understand how we use language
