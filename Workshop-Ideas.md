@@ -31,11 +31,9 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
 * programs/code/algorithms
 * What does that form afford; What does that form limit;   
     - What kinds of ambiguity are prevented or supported.
-
-## Archiving
-* writing is technology
-* computers are tech
-* what's lost in moving from thought to language or thought to code?
+    - what's lost in moving from thought to language or thought to code?
+   -  archiving
+* writing as technology; computers are technoology
 
 ## Translation
 * internationalization and localization
