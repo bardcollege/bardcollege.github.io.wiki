@@ -1,3 +1,6 @@
+# Is coding language?
+
+What do each of these terms mean?  Code, at least its definition, is human-made and well-defined (in syntax and semantics), whereas language has arisen organically with the species.
 
 ## The following are possible modules for class discussion.  In each we imagine discussing
 * What is the module's topic
@@ -13,6 +16,7 @@
 * algorithms
 
 ## Syntax and semantics (& pragmatics)
+* can computation help us understand how we use language
 
 ## Structure of larger forms (documents)
 * sentences, pages, paragraphs, headings, bilbios, indices (links)
