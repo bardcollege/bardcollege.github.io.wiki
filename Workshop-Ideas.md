@@ -17,7 +17,7 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
 * **Software Studies: A Lexicon**. Edited by Fuller. MIT Press. 2008. <http://dm.ncl.ac.uk/courseblog/files/2010/02/softwarestudies.pdf>.
     - "Algorithms". Goffey. Pg. 15--20.
     - "Code (or, How You Can Write Something Differently)". Friedrich Kittler. Pg. 40--47.
-* Austin's (*How to do things with words*)(http://www.ling.upenn.edu/~rnoyer/courses/103/Austin.pdf)
+* Austin's [*How to do things with words*](http://www.ling.upenn.edu/~rnoyer/courses/103/Austin.pdf)
 
 ## Syntax and semantics (& pragmatics)
 * can computation help us understand how we use language
