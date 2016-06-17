@@ -37,7 +37,7 @@
     - Early view (Richards) of [close reading] (http://www.criticalthinking.org/pages/the-art-of-close-reading-part-one/509) via paraphrase using a simple vocabulary with objective semantics--reminds one of the limitations in coding enforced by programming languages
  -  Diversity of coding languages ([Hello World](https://en.wikibooks.org/wiki/Computer_Programming/Hello_world) in many languages including the [esoteric](https://en.wikipedia.org/wiki/Esoteric_programming_language))
  - Evolution of Language & Language Evolution
-     - Oral → Written → Code?
+     - Oral → Written → Code?; Ambiguity & Affordances
      - Ancestry of [coding languages](https://ccrma.stanford.edu/courses/250a-fall-2005/docs/ComputerLanguagesChart.png);
     [natural languages](http://ed.ted.com/lessons/how-languages-evolve-alex-gendler); [engineered languages](https://en.wikipedia.org/wiki/Esperanto_Wikipedia)
  - Communities around coding languages (e.g., [github](https://github.com/) & [ruby controversy](https://bugs.ruby-lang.org/issues/12004))
