@@ -1,2 +1,50 @@
-something
-# ## [asdf](asdf)
+
+## The following are possible modules for class discussion.  In each we imagine discussing
+* What is the module's topic
+* Why is the module relevant to computation and language
+* How - what activity would broaden understanding
+* Who - are there individuals to associate (e.g. Chomsky/Stallman/Lovelace)
+* Required reading: keep it short
+* Supplemental reading
+* Producer vs. Consumer: make chefs, not cooks
+
+## How to do things with words
+* pragmatics
+* algorithms
+
+## Syntax and semantics (& pragmatics)
+
+## Structure of larger forms (documents)
+* sentences, pages, paragraphs, headings, bilbios, indices (links)
+* activity: describe a particular layout using words (stands in for semantics of markup language)
+
+## Language: Is it spoken or written?
+* human lang
+* written algorithms
+
+## Archiving
+* writing is technology
+* computers are tech
+* what's lost in moving from thought to language or thought to code?
+
+## Translation
+* internationalization and localization
+* coding as translation of thought
+* unicode
+* multiple PC's (huh?)
+* paraphrase is basis to induce close reading
+
+## Copying and versioning and erasing
+* monks copying, word processing
+* github (link to its use in the studio)
+* diff
+* IP/Copyright
+
+## Beyond Language
+* interactivity of the algorithm
+* pictures and viz
+* machine learning
+* gui's
+
+
+
