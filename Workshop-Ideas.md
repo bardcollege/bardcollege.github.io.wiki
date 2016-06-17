@@ -27,8 +27,10 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
 * activity: describe a particular layout using words (stands in for semantics of markup language)
 
 ## Language: Is it spoken or written?
-* human lang
-* written algorithms
+* human language: oral and written
+* programs/code/algorithms
+* What does that form afford; What does that form limit;   
+    - What kinds of ambiguity are prevented or supported.
 
 ## Archiving
 * writing is technology
