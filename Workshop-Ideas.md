@@ -36,11 +36,11 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
 * writing as technology; computers are technoology
 
 ## Translation
-* internationalization and localization
 * coding as translation of thought
+* internationalization and localization
 * unicode
-* multiple PC's (huh?)
-* paraphrase is basis to induce close reading
+* multiplicity & diversity of programming languages; 
+* paraphrasing as basis to induce close reading
 
 ## Copying and versioning and erasing
 * monks copying, word processing
