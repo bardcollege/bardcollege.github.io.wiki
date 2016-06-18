@@ -46,7 +46,7 @@
 
 *WHY: What is the purpose of code?*
 
- - Automation vs. Communication vs. Simulation
+ - Automation vs. **Communication** vs. Simulation
  - Implications: labor; surveillance; privacy; security; control; search; filtering; entertainment
 
 *BEYOND code and coding*
