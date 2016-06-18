@@ -32,7 +32,7 @@
  - Semantics: symbol types, predicate logic, representations
      - Self-reference ([Barber](https://en.wikipedia.org/wiki/Barber_paradox) & [Grelling-Nelson](https://en.wikipedia.org/wiki/Grelling%E2%80%93Nelson_paradox) Paradoxes; [Quines](https://en.wikipedia.org/wiki/Quine_(computing)))
  - [Literacy](http://www.digitalliteracy.gov/): Reading & Writing 
-    - Dead Languages; [Read-Only](http://c2.com/cgi/wiki?ReadOnlyLanguage) Languages; [Write-Only](http://c2.com/cgi/wiki?WriteOnlyLanguage) Languages; [Living Document](https://en.wikipedia.org/wiki/Living_document)
+    - [Dead Languages](http://www.theguardian.com/education/2013/sep/16/why-learn-a-dead-language); [Read-Only](http://c2.com/cgi/wiki?ReadOnlyLanguage) Languages; [Write-Only](http://c2.com/cgi/wiki?WriteOnlyLanguage) Languages; [Living Documents](https://en.wikipedia.org/wiki/Living_document)
     - Close-reading code: view-source; translation
     - Early view (Richards) of [close reading] (http://www.criticalthinking.org/pages/the-art-of-close-reading-part-one/509) via paraphrase using a simple vocabulary with objective semantics--reminds one of the limitations in coding enforced by programming languages
  -  Diversity of coding languages ([Hello World](https://en.wikibooks.org/wiki/Computer_Programming/Hello_world) in many languages including the [esoteric](https://en.wikipedia.org/wiki/Esoteric_programming_language))
