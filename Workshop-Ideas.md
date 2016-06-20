@@ -20,7 +20,9 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
 * Austin's [*How to do things with words*](http://www.ling.upenn.edu/~rnoyer/courses/103/Austin.pdf)
 
 ## Syntax and semantics (& pragmatics)
-* can computation help us understand how we use language
+* Topic: Can and understanding of computation and its differences with natural languages inform our understanding of the latter?
+    - Readings: "Language". Cramer pp. 168-174.
+    - Activity: The sentence generation game (in Switching Codes) shows how the combinatorial syntactic variations lead to novel semantics.  Poetry generators might work for this, too.
 
 ## Structure of larger forms (documents)
 * sentences, pages, paragraphs, headings, bilbios, indices (links)
