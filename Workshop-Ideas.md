@@ -21,8 +21,8 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
 
 ## Syntax and semantics (& pragmatics)
 * Topic: Can and understanding of computation and its differences with natural languages inform our understanding of the latter?  Since computer languages are engineered they have a level at which their structure and meaning are formally specified.  Human language does not have such a well-specified level.  Comparison of aspects of each (e.g., generation of longer sentences from smaller parts) gives greater depth to discussions of form and meaning.
-    - Readings: "Language". Cramer pp. 168-174.
-    - Activity: The sentence generation game (in Switching Codes) shows how the combinatorial syntactic variations lead to novel semantics.  Poetry generators might work for this, too.
+* Readings: "Language". Cramer pp. 168-174.
+* Activity: The sentence generation game (in Switching Codes) shows how the combinatorial syntactic variations lead to novel semantics.  Poetry generators might work for this, too.
 
 ## Structure of larger forms (documents)
 * sentences, pages, paragraphs, headings, bilbios, indices (links)
