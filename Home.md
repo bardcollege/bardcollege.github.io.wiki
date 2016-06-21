@@ -28,7 +28,7 @@
 - What does it mean [for software to be free](http://www.gnu.org/philosophy/free-sw.en.html)?
 
 *HOW is code language (or not)?*
- - Form/Genre/[Structure](http://www.oxfordreference.com/page/structure_of_book/the-structure-of-a-book)/[Grammar](https://www.cs.wmich.edu/~bhardin/cs4850/ChomskyPresentation.pdf)
+ - Form/Genre/[Structure](http://www.oxfordreference.com/page/structure_of_book/the-structure-of-a-book)/[Grammar](https://www.cs.wmich.edu/~bhardin/cs4850/ChomskyPresentation.pdf)/[Style](http://xkcd.com/1695/)
  - Semantics: symbol types, predicate logic, representations
      - Self-reference ([Barber](https://en.wikipedia.org/wiki/Barber_paradox) & [Grelling-Nelson](https://en.wikipedia.org/wiki/Grelling%E2%80%93Nelson_paradox) Paradoxes; [Quines](https://en.wikipedia.org/wiki/Quine_(computing)))
  - [Literacy](http://www.digitalliteracy.gov/): Reading & Writing 
