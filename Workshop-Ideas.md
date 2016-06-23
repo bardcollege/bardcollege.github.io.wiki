@@ -21,7 +21,7 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
 
 ## Syntax and semantics (& pragmatics)
 * Topic: Can and understanding of computation and its differences with natural languages inform our understanding of the latter?  Since computer languages are engineered they have a level at which their structure and meaning are formally specified.  Human language does not have such a well-specified level.  Comparison of aspects of each (e.g., generation of longer sentences from smaller parts) gives greater depth to discussions of form and meaning.
-* Readings: "Language". Cramer pp. 168-174.
+* Readings: "Language". Cramer pp. 168-174; Hofstadter GEB pp. 153-157, 
 * Activity: The sentence generation game (in Switching Codes) shows how the combinatorial syntactic variations lead to novel semantics.  Poetry generators might work for this, too.
 
 ## Structure of larger forms (documents)
@@ -39,7 +39,7 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
 
 ## Translation
 * Topic: Can we view coding as translation from thought to language, thereby allowing other minds to grasp the original thought?  How is this related to information?  How is this different from verifying close reading by translating into other words?
-* Readings: Kittler pp 40-47 (not particularly good); Borgmann (in Switching Codes, pp. 184-188).
+* Readings: Kittler pp 40-47 (not particularly good); Borgmann (in Switching Codes, pp. 184-188); Hofstadter pp. 366-368, 372-377,379-382
 * Activity: What is lost in translation?
 * coding as translation of thought
 * internationalization and localization
