@@ -51,3 +51,5 @@ magazine subscriptions seem plausible, as well as the kind of mail-order
 and home improvement marketing patterns we have now."
 [Butler Lampson](https://en.wikipedia.org/wiki/Butler_Lampson). 
 [Programmers as Authors](http://research.microsoft.com/en-us/um/people/blampson/10-SPEGuestEditorial/WebPage.html).
+
+"..when you write a program, think of it primarily as a work of literature. You're trying to write something that human beings are going to read. Don't think of it primarily as something a computer is going to follow. The more effective you are at making your program readable, the more effective it's going to be: You'll understand it today, you'll understand it next week, and your successors who are going to maintain and modify it will understand it." [Donald Knuth](http://www.drdobbs.com/an-interview-with-donald-knuth/184409858)
