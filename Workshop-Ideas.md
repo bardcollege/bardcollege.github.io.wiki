@@ -19,10 +19,11 @@ What do each of these terms mean?  Code, at least its definition, is human-made 
     - "Code (or, How You Can Write Something Differently)". Friedrich Kittler. Pg. 40--47.
 * Austin's [*How to do things with words*](http://www.ling.upenn.edu/~rnoyer/courses/103/Austin.pdf)
 
-## Syntax and semantics (& pragmatics)
+## What does it take to make a language?  (Syntax and semantics & pragmatics)
 * Topic: Can and understanding of computation and its differences with natural languages inform our understanding of the latter?  Since computer languages are engineered they have a level at which their structure and meaning are formally specified.  Human language does not have such a well-specified level.  Comparison of aspects of each (e.g., generation of longer sentences from smaller parts) gives greater depth to discussions of form and meaning.
 * Readings: "Language". Cramer pp. 168-174; Hofstadter GEB pp. 153-157, 
 * Activity: The sentence generation game (in Switching Codes) shows how the combinatorial syntactic variations lead to novel semantics.  Poetry generators might work for this, too.
+* Activity/Reading: work through parts of [Norvig's Lispy] (http://norvig.com/lispy.html)
 
 ## Structure of larger forms (documents)
 * sentences, pages, paragraphs, headings, bilbios, indices (links)
