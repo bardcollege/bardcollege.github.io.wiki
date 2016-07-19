@@ -3,6 +3,7 @@
  - "Copy". Parikka. Pg. 70 -- 78.
  - "Language". Cramer. Pg. 168--173
  - "Source Code". Krysa and Sedek. Pg. 236--243.
+ - "Algorithms". Goffey. Pg. 15--20.
  - "Weird Languages". Mateas. Pg. 267--275.
 
 **CODE: The Hidden Language of Computer Hardware and Software**. Petzold. Microsoft Press. 2000. (Book is beyond the scope, but [the interview with author](http://www.amazon.com/exec/obidos/tg/feature/-/13004/102-1065488-6486457) is worthwhile)
