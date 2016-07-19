@@ -2,6 +2,12 @@
 
 What do each of these terms mean?  Code, at least its definition, is human-made and well-defined (in syntax and semantics), whereas language has arisen organically with the species.
 
+
+1. Language and Action (pragmatics & programs)
+2. Programs to Generate Natural Language (mad libs & markov chains)
+3. Translation and Close Reading
+4. Language Creation and Evolution (hello world)
+
 ## The following are possible modules for class discussion.  In each we imagine discussing
 * What is the module's topic
 * Why is the module relevant to computation and language
