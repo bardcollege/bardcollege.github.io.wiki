@@ -58,4 +58,4 @@ and home improvement marketing patterns we have now."
 
 "A human must turn information into intelligence or knowledge. We've tended to forget that no computer will ever ask a new question." [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
 
-"The Analytical Engine has no pretensions whatever to *originate* anything. It can do whatever we *know how to order it* to perform. It can *follow* analysis; but it has no power of *anticipating* any analytical relations or truths. Its province is to assist us to making available what we are already acquainted with." [Ada Lovelace](https://en.wikipedia.org/wiki/Donald_Knuth)
+"The Analytical Engine has no pretensions whatever to *originate* anything. It can do whatever we *know how to order it* to perform. It can *follow* analysis; but it has no power of *anticipating* any analytical relations or truths. Its province is to assist us to making available what we are already acquainted with." [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace)
