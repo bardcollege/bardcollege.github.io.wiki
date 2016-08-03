@@ -11,6 +11,7 @@
 * After S complete, ask about spaces in html and line breaks.
 * What if a '<' in a tag is deleted?  Have them try it out.
 * Mention the HTML tutorial material in the comment.  Have them turn that into a visible link on this page.
+* If index.html is modified, why does clicking Code link not show changes?
 
 
 ###w1.html: Def of code and language
