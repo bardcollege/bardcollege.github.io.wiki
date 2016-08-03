@@ -1,6 +1,6 @@
 ## Intro -- Reading and Writing for the Web (00:00)
 * The web offers ways to make ideas accessible in new ways and to a broader audience
-* An essential part of the web is linking and dynamic pages
+* An essential part of the web is linking (non-linear branching narrative) and dynamic pages
 * This tutorial will be interrogating the question: *Is Code Language?*
 
 ###Github Preliminaries (00:03)
