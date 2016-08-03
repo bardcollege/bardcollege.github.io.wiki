@@ -7,10 +7,11 @@
       - facebook for open source collaboration <https://github.com/trending>
       - hosting, but also versioning & collaboration
       - why not just use google docs? 
-* BY DEFAULT ALL POSTED MATERIAL IS PUBLIC 
+* BY DEFAULT ALL POSTED MATERIAL IS PUBLIC
+* <http://bardcollege.github.io/github_tutorial.pdf> 
 * Create github accounts (they are free to pick any username)
      * Be sure they verify their email account (login into email an click link)
-* `fork` workshop materials: <http://bardcollege.github.io/github_tutorial.pdf>
+* `fork` workshop materials
 * Let students follow the tutorial
 
 ###index.html: Viewing source
