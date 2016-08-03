@@ -15,7 +15,7 @@
 * `fork` workshop materials
 * Let students follow the tutorial
 
-###index.html: Viewing source & Tags (00:15)
+###index.html: Viewing source (00:15)
 * MAIN IDEA: SOURCE CODE
 * Show the source using `view-source`
 * Does the comment appear?
