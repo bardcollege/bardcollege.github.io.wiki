@@ -1,7 +1,7 @@
 
 ###Github Preliminaries
 Create github accounts, clone workshop materials: <http://bardcollege.github.io/github_tutorial.pdf>
-*Let students follow the tutorial
+* Let students follow the tutorial
 
 ###index.html
 
