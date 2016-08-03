@@ -3,44 +3,49 @@
 Create github accounts, clone workshop materials: <http://bardcollege.github.io/github_tutorial.pdf>
 * Let students follow the tutorial
 
-###index.html
+###index.html: Viewing source
 
 Points to note
-*Show S the source vs. web view in another tab
-*Does the comment appear?
-*Have students replace text.
-*After S complete, ask about spaces in html and line breaks.
-*What if a '<' in a tag is deleted?  Have them try it out.
-*Mention the HTML tutorial material in the comment.  Have them turn that into a visible link on this page.
+* Show S the source vs. web view in another tab
+* Does the comment appear?
+* Have students replace text.
+* After S complete, ask about spaces in html and line breaks.
+* What if a '<' in a tag is deleted?  Have them try it out.
+* Mention the HTML tutorial material in the comment.  Have them turn that into a visible link on this page.
 
 
-###w1.html
-*What happens when Code is clicked?
-*Discuss a few responses to the program/language question.
-*Ask S in pairs to figure out what these tags mean: h1, h3, ul, li, a, html, head, body.  Zip through, getting their responses using display to demonstrate.
+###w1.html: Def of code and language
+* What happens when Code is clicked?
+* Discuss a few responses to the program/language question.
+* Ask S in pairs to figure out what these tags mean: h1, h3, ul, li, a, html, head, body.  Zip through, getting their responses using display to demonstrate.
 
 
-###w2.html: Links
+###w2.html: Quotes
+* Maybe hear a few quotes
+
+
+###w3.html: Formatting and CSS
+* How did colors change?
+* How is CSS file organized and related to the tags?  Note use of span and dot tags in CSS.
+* Have S figure out how to reveal what is blacked-out.  How does this redacting work?
+
+###w4.html: Hyperlinks
 Linking is an important feature: it builds the web.
 Note links
 
-###w3.html: Formatting and CSS
-How did colors change?
-Syntax of css file
-What is blacked-out and how is it done?
 
-###w4.html: Media and iframes
-image types?
-how to upload
-how to refer to uploaded image
-(these html become your notes for the future)
+###w4.html: Images
+* image types?
+* how are those QR codes represented?
+* how to upload 
+* how to refer to uploaded image
 
 ###w5.html: Essay
 
 ###w6.html: Active code
-How much to understand code?
+* How much to understand code?
 
 ###w7.html: Interactive essay
-pattern matching
-rules
+* pattern matching
+* writing rules (write, test, debug)
 
