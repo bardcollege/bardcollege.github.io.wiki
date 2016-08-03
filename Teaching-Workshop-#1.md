@@ -1,11 +1,10 @@
 
 ###Github Preliminaries
-Create github accounts, clone workshop materials: <http://bardcollege.github.io/github_tutorial.pdf>
+* Create github accounts, clone workshop materials: <http://bardcollege.github.io/github_tutorial.pdf>
 * Let students follow the tutorial
 
 ###index.html: Viewing source
 
-Points to note
 * Show S the source vs. web view in another tab
 * Does the comment appear?
 * Have students replace text.
@@ -41,11 +40,19 @@ Note links
 * how to refer to uploaded image
 
 ###w5.html: Essay
+* After about 10 minutes, have students share URLs and comment on one another's pages.
 
 ###w6.html: Active code
-* How much to understand code?
+* Have S reload the page several times
+* Examine quote.js to discuss variables and how words are chosen
+* Discuss the I Ching quotes
 
 ###w7.html: Interactive essay
-* pattern matching
-* writing rules (write, test, debug)
+* Have S play with Eliza
+* Discuss how they think it works
+* Look at code.
+      - Review match_pattern at a high level
+      - Have S write, test and debug new rules
+
+### Wrap up?
 
