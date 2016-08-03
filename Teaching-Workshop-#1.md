@@ -56,12 +56,14 @@
 * After about 10 minutes, have students share URLs and comment on one another's pages.
 
 ###w6.html: Active code (00:70)
+* MAIN IDEA: DYNAMIC CONTENT (iteration & randomness)
 * Have S reload the page several times
 * Examine quote.js to discuss variables and how words are chosen
 * Discuss the I Ching quotes
 * Ask the students to change some of the words in the javascript
 
 ###w7.html: Interactive essay (00:80)
+* MAIN IDEA: INTERACTIVITY
 * Have S play with Eliza
 * Discuss how they think it works
 * Look at code.
