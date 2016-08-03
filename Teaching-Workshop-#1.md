@@ -1,7 +1,12 @@
+## Intro
+* The web offers ways to make ideas accessible in new ways and to a broader audience
+* An essential part of the web is linking and dynamic pages
 
 ###Github Preliminaries
 * Create github accounts, clone workshop materials: <http://bardcollege.github.io/github_tutorial.pdf>
 * Let students follow the tutorial
+* Note that github can be used for many types of collaboration and web page hosting
+      - why not just use google docs?
 
 ###index.html: Viewing source
 
