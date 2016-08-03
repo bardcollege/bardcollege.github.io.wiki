@@ -9,6 +9,7 @@
       - why not just use google docs? 
 * BY DEFAULT ALL POSTED MATERIAL IS PUBLIC 
 * Create github accounts (they are free to pick any username)
+     * Be sure they verify their email account (login into email an click link)
 * `fork` workshop materials: <http://bardcollege.github.io/github_tutorial.pdf>
 * Let students follow the tutorial
 
