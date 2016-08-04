@@ -2,6 +2,7 @@
 * The web offers ways to make ideas accessible in new ways and to a broader audience
 * An essential part of the web is linking (non-linear branching narrative) and dynamic pages
 * Start with a Free Write; "What is Code" & find web images, links, youtube about that.
+* Encourage students to use multiple tabs (main page; github; view-source)
 
 ###Github Preliminaries (00:03)
 * Github can be used for many types of collaboration (and it turns out web page hosting)
