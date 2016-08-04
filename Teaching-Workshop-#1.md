@@ -19,7 +19,7 @@
 * MAIN IDEA: SOURCE CODE
 * Reading Code: Two Audiences (Computers and Humans); Writing Code (Humans and Computers)
 * Interpreting Code & Translating Code
-* Show the source using `view-source`
+* Show the source using `view-source`; close reading & "context clues"
 * Does the comment appear?
 * Describe the structure of the comment. 
 * Have students replace text.
