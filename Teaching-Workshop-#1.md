@@ -17,6 +17,8 @@
 
 ###index.html: Viewing source (00:15)
 * MAIN IDEA: SOURCE CODE
+* Reading Code: Two Audiences (Computers and Humans); Writing Code (Humans and Computers)
+* Interpreting Code & Translating Code
 * Show the source using `view-source`
 * Does the comment appear?
 * Describe the structure of the comment. 
