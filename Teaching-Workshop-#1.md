@@ -61,6 +61,7 @@
 
 ###w5.html: Essay (00:60)
 * MAIN IDEA: PULL TOGETHER
+* Translate Free Write into HTML
 * After about 10 minutes, have students share URLs and comment on one another's pages.
 
 ###w6.html: Active code (00:70)
