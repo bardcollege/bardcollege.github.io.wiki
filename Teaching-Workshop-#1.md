@@ -16,7 +16,12 @@
 * `fork` workshop materials
 * Let students follow the tutorial
 
-###index.html: Viewing source (00:15)
+### index.html
+* Have S play with Eliza
+* Early chat bot from 1966; acts like psychotherapist
+* interaction via language; code written in language
+
+###w0: Viewing source (00:15)
 * MAIN IDEA: SOURCE CODE
 * Reading Code: Two Audiences (Computers and Humans); Writing Code (Humans and Computers)
 * Interpreting Code & Translating Code
