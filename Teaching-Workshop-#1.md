@@ -28,7 +28,6 @@
 * Interpreting Code & Translating Code
     * sequencing of statements
     * Show the source using git hub edit`; close reading & "context clues"
-    * context clues; syntax highlighting in github
 * Does the comment appear?
      * Describe the structure of the comment. 
 * Have students replace text.
@@ -41,7 +40,8 @@
 ###w1.html: Tags (00:25)
 * MAIN IDEA: LINKS
 * What happens when Code is clicked?
-* Discuss a few responses to the program/language question.
+* context clues; syntax highlighting in github
+* Discuss a few responses to the code as language question and their links.
 * Ask S in pairs to figure out what these tags mean: h1, h3, ul, li, a, html, head, body.  Zip through, getting their responses using display to demonstrate.
 
 ###w2.html: Quotes (00:35)
