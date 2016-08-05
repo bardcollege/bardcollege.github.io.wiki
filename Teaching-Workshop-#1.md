@@ -17,12 +17,12 @@
 * `fork` workshop materials
 * Let students follow the tutorial
 
-### index.html
+### index.html (00:15)
 * Have S play with Eliza
 * Early chat bot from 1966; acts like psychotherapist
 * interaction via language; code written in language; interactive-multi-media essays
 
-###w0: Viewing source (00:15)
+###w0: Viewing source (00:20)
 * MAIN IDEA: SOURCE CODE
 * Reading Code: Two Audiences (Computers and Humans); Writing Code (Humans and Computers)
 * Interpreting Code & Translating Code
@@ -37,25 +37,25 @@
 * If index.html is modified, why does clicking Code link not show changes?
 
 
-###w1.html: Tags (00:25)
+###w1.html: Tags (00:30)
 * MAIN IDEA: LINKS
 * What happens when Code is clicked?
 * context clues; syntax highlighting in github
 * Discuss a few responses to the code as language question and their links.
 * Ask S in pairs to figure out what these tags mean: h1, h3, ul, li, a, html, head, body.  Zip through, getting their responses using display to demonstrate.
 
-###w2.html: Quotes (00:35)
+###w2.html: Quotes (00:40)
 * MAIN IDEA: STRUCTURE
 * Maybe hear a few quotes
 
 
-###w3.html: Formatting and CSS (00:40)
+###w3.html: Formatting and CSS (00:45)
 * MAIN IDEA: AESTHETICS
 * How did colors change?
 * How is CSS file organized and related to the tags?  Note use of span and dot tags in CSS.
 * Have S figure out how to reveal what is blacked-out.  How does this redacting work?
 
-###w4.html: Multimeda (00:50)
+###w4.html: Multimeda (00:55)
 * MAIN IDEA: MULTIMEDIA
 * image types?
 * how to upload 
@@ -63,13 +63,13 @@
 * Translate Free Write into HTML
 * After about 10 minutes, have students share URLs and comment on one another's pages.
 
-###w5.html: Active code (00:70)
+###w5.html: Active code (00:65)
 * MAIN IDEA: DYNAMIC CONTENT (iteration & randomness)
 * Have S reload the page several times
 * Examine quote.js to discuss the quotoe with variables and how words are chosen in list
 * Ask the students to change some of the words in the javascript
 
-###index.html: Interactive essay (00:80)
+###index.html: Interactive essay (00:75)
 * MAIN IDEA: INTERACTIVITY
 * Have S play with Eliza
 * Discuss how they think it works
