@@ -78,4 +78,8 @@
       - Have S write, test and debug new rules
 
 ### Wrap up? (00:90)
+* How does this help essay writing?
+* Is Code Language?
+* Show your about me pages.
+* Preview dialogues and workshop 2.
 
