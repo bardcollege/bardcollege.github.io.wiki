@@ -55,8 +55,8 @@
 * How is CSS file organized and related to the tags?  Note use of span and dot tags in CSS.
 * Have S figure out how to reveal what is blacked-out.  How does this redacting work?
 
-###w4.html: WRITING ON THE WEB (00:55)
-* MAIN IDEA: ENRICHING YOUR WRITING
+###w4.html: Incorporating multimedia (00:55)
+* MAIN IDEA: ENRICHING WEB-BASED WRITING
 * image types?
 * how to upload 
 * how to refer to uploaded image
