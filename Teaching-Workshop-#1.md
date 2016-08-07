@@ -18,7 +18,7 @@
 * Let students follow the tutorial
 
 ### index.html (00:15)
-* Have S play with Eliza
+* Have S play with Eliza (named after flower girl in Pygmalion and later Broadway play (My Fair Lady) [https://en.wikipedia.org/wiki/My_Fair_Lady])
 * Early chat bot from 1966; acts like psychotherapist
 * interaction via language; code written in language; interactive-multi-media essays
 
