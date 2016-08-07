@@ -18,7 +18,7 @@
 * Let students follow the tutorial
 
 ### index.html (00:15)
-* Have S play with Eliza (named after flower girl in Pygmalion and later Broadway play (My Fair Lady) [https://en.wikipedia.org/wiki/My_Fair_Lady])
+* Have S play with Eliza (named after flower girl in Pygmalion and later Broadway play [My Fair Lady] (https://en.wikipedia.org/wiki/My_Fair_Lady))
 * Early chat bot from 1966; acts like psychotherapist
 * interaction via language; code written in language; interactive-multi-media essays
 
@@ -55,8 +55,8 @@
 * How is CSS file organized and related to the tags?  Note use of span and dot tags in CSS.
 * Have S figure out how to reveal what is blacked-out.  How does this redacting work?
 
-###w4.html: Multimeda (00:55)
-* MAIN IDEA: MULTIMEDIA
+###w4.html: WRITING ON THE WEB (00:55)
+* MAIN IDEA: ENRICHING YOUR WRITING
 * image types?
 * how to upload 
 * how to refer to uploaded image
@@ -74,11 +74,11 @@
 * Have S play with Eliza
 * Discuss how they think it works
 * Look at code.
-      - Review match_pattern at a high level
-      - Have S write, test and debug new rules
+      - Look at how rules work
+      - Have S write, test and debug and share a couple of new rules
 
 ### Wrap up? (00:90)
-* How does this help essay writing?
+* How does this enhance communication of written ideas?
 * Is Code Language?
 * Show your about me pages.
 * Preview dialogues and workshop 2.
