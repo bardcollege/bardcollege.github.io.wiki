@@ -11,7 +11,7 @@
       - facebook for open source collaboration <https://github.com/trending>
       - hosting, but also versioning & collaboration
       - Potential Question: why not just use google docs?  
-          - collaboration; open-soure; 
+          - collaboration; open-source; 
           - write; store & share code
           - free web space
 * BY DEFAULT ALL POSTED MATERIAL IS PUBLIC
