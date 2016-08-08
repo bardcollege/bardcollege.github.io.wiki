@@ -24,6 +24,7 @@
 ### index.html (00:15)
 * Have S play with Eliza (named after flower girl in [Pygmalion] (https://en.wikipedia.org/wiki/Pygmalion_(play)) and later Broadway play [My Fair Lady] (https://en.wikipedia.org/wiki/My_Fair_Lady))
 * Early chat bot from 1966; acts like psychotherapist
+* Modern Chatbots: Siri, Cortanta, Cleverbot, Tay
 * interaction via language; code written in language; interactive-multi-media essays
 
 ###w0: Viewing source (00:20)
