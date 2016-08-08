@@ -1,9 +1,10 @@
+* Connect to writing & reading terms whenever you can (reading, writing, punctuation, audience, context clues, close reading)
+* Encourage students to use multiple tabs (main page; github)
+
 ## Intro -- Reading and Writing for the Web (00:00)
 * The web offers ways to make ideas accessible in new ways and to a broader audience
 * An essential part of the web is linking (non-linear branching narrative) and dynamic pages
 * Start discussion of their Free Write: "What meanings of Code did you encounter"
-* Connect to writing & reading terms whenever you can (reading, writing, punctuation, audience, context clues, close reading)
-* Encourage students to use multiple tabs (main page; github)
 
 ###Github Preliminaries (00:03)
 * Github can be used for many types of collaboration (and it turns out web page hosting)
