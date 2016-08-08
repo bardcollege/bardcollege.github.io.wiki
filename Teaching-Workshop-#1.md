@@ -7,6 +7,7 @@
 * Start discussion of their Free Write: "What meanings of Code did you encounter"
 
 ###Github Preliminaries (00:03)
+* have http://bardcollege.github.io open in a tab (refer to that URL when searching)
 * Github can be used for many types of collaboration (and it turns out web page hosting)
       - facebook for open source collaboration <https://github.com/trending>
       - hosting, but also versioning & collaboration
