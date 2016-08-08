@@ -10,7 +10,7 @@
 * Github can be used for many types of collaboration (and it turns out web page hosting)
       - facebook for open source collaboration <https://github.com/trending>
       - hosting, but also versioning & collaboration
-      - why not just use google docs? 
+      - Potential Question: why not just use google docs? 
 * BY DEFAULT ALL POSTED MATERIAL IS PUBLIC
 * <http://bardcollege.github.io/github_tutorial.pdf> 
 * Create github accounts (they are free to pick any username)
