@@ -3,10 +3,14 @@
 * Pose Questions and Tasks rather than lecture.
     * Give them challenges to see what's different
 * Make sure your font size is big enough for everyone to see (zoom in on browser).
+* OK if every workshop is different
 
 ## Intro -- Reading and Writing for the Web (00:00)
 * The web offers ways to make ideas accessible in new ways and to a broader audience
-* An essential part of the web is linking (non-linear branching narrative) and dynamic pages
+* An essential part of the web is linking (non-linear branching narrative), media, and dynamic pages
+    * HTML (links; non-linear)
+    * CSS (formatting; reuse: new tags)
+    * Javascript (dynamics; webpages that change)
 * Start discussion of their Free Write: "What meanings of Code did you encounter"
 
 ###Github Preliminaries (00:03)
@@ -48,16 +52,16 @@
 
 
 ###w1.html: Tags (00:30)
-* MAIN IDEA: LINKS
+* MAIN IDEA: LINKS & TAGS
 * What happens when Code is clicked?
 * context clues; syntax highlighting in github
 * Discuss a few responses to the code as language question and their links.
-* Ask S in pairs to figure out what these tags mean: h1, h3, ul, li, a, html, head, body.  Zip through, getting their responses using display to demonstrate.
+* Ask S in pairs to figure out what these tags mean: h1, h3, quote, a, html, head, body.  Zip through, getting their responses using display to demonstrate.
 
-###w2.html: Quotes (00:40)
+###w2.html: Structure (00:40)
 * MAIN IDEA: STRUCTURE
-* Maybe hear a few quotes
-
+* ul & li
+* head & body
 
 ###w3.html: Formatting and CSS (00:45)
 * MAIN IDEA: AESTHETICS
