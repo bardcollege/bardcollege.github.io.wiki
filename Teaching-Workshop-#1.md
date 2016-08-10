@@ -38,7 +38,6 @@
 ###w0: Viewing source (00:20)
 * MAIN IDEA: SOURCE CODE
 * Reading Code: Two Audiences (Computers and Humans); Writing Code (Humans and Computers)
-* Data & Meta-Data
 * Interpreting Code & Translating Code
     * sequencing of statements
     * Show the source using git hub edit`; close reading & "context clues"
@@ -53,6 +52,7 @@
 
 ###w1.html: Tags (00:30)
 * MAIN IDEA: LINKS & TAGS
+* Data & Meta-Data
 * What happens when Code is clicked?
 * context clues; syntax highlighting in github
 * Discuss a few responses to the code as language question and their links.
