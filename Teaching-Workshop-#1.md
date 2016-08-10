@@ -1,5 +1,8 @@
 * Connect to writing & reading terms whenever you can (reading, writing, punctuation, audience, context clues, close reading)
 * Encourage students to use multiple tabs (main page; github)
+* Pose Questions and Tasks rather than lecture.
+    * Give them challenges to see what's different
+* Make sure your font size is big enough for everyone to see (zoom in on browser).
 
 ## Intro -- Reading and Writing for the Web (00:00)
 * The web offers ways to make ideas accessible in new ways and to a broader audience
@@ -71,7 +74,7 @@
 * After about 10 minutes, have students share URLs and comment on one another's pages.
 
 ###w5.html: Active code (00:65)
-* MAIN IDEA: DYNAMIC CONTENT (iteration & randomness)
+* MAIN IDEA: DYNAMIC CONTENT -- CHANGE (iteration & randomness)
 * Have S reload the page several times
 * Examine quote.js to discuss the quotoe with variables and how words are chosen in list
 * Ask the students to change some of the words in the javascript
