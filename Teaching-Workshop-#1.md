@@ -60,7 +60,7 @@
 * MAIN IDEA: AESTHETICS
 * How did colors change?
 * How is CSS file organized and related to the tags?  Note use of span and dot tags in CSS.
-* Have S figure out how to reveal what is blacked-out.  How does this redacting work?
+* Have S figure out how to black-out, bold or emphasize other text.  How does this redacting work?
 
 ###w4.html: Incorporating multimedia (00:55)
 * MAIN IDEA: ENRICHING WEB-BASED WRITING
