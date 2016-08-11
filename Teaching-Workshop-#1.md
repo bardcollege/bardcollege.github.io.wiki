@@ -4,6 +4,7 @@
     * Give them challenges to see what's different
 * Make sure your font size is big enough for everyone to see (zoom in on browser).
 * OK if every workshop is different
+* OK to have students get up and physically share or "ghost write" someone else's page.
 
 ## Intro -- Reading and Writing for the Web (00:00)
 * The web offers ways to make ideas accessible in new ways and to a broader audience
@@ -12,6 +13,7 @@
     * CSS (formatting; reuse: new tags)
     * Javascript (dynamics; webpages that change)
 * Start discussion of their Free Write: "What meanings of Code did you encounter"
+    - try small groups; having every student say a word about code
 
 ###Github Preliminaries (00:03)
 * have http://bardcollege.github.io open in a tab (refer to that URL when searching)
